@@ -122,12 +122,6 @@ Smart-Irrigation-ML/
 ├── Smart_Irrigation_ML_Project.ipynb
 ├── README.md
 ├── Smart_irrigation_project_dataset.csv
-│
-├── results/
-│   ├── eda_visualizations/
-│   └── model_evaluation/
-│
-└── .gitignore
 ```
 
 *Include the dataset only if its original distribution terms permit redistribution.*
